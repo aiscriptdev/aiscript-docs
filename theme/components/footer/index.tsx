@@ -45,6 +45,8 @@ export const Footer = () => {
                         <div className={styles.links}>
                             <a href="https://geddle.com" className={styles.link}>Geddle</a>
                             <a href="https://arrfounder.com" className={styles.link}>Arrfounder</a>
+                            <a href="https://aiberm.com" className={styles.link}>Aiberm</a>
+                            <a href="https://meiguo.app" className={styles.link}>Meiguo.app</a>
                         </div>
                     </div>
                 </div>
